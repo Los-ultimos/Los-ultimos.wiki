@@ -16,7 +16,9 @@
 
 ## Casos de uso
 * Introducción
-* (En progreso según vayamos viendo)
+* Casos de uso (Personal de registro y cliente)
+* Casos de uso (Personal veterinario)
+* Casos de uso (Personal administrativo)
 
 ## Mockups
 * Introducción
