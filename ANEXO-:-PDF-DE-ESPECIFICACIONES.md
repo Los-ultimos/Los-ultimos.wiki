@@ -1,1 +1,1 @@
-[Project Presentation](https://raw.githubusercontent.com/Los-ultimos/Los-ultimos/main/PDFdeEspecificaciones.pdf "Project Presentation PDF")
+[Link al PDF del documento del proyecto de SICOES](https://raw.githubusercontent.com/Los-ultimos/Los-ultimos/main/PDFdeEspecificaciones.pdf "Project Presentation PDF")
